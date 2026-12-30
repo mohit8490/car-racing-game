@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1f5c3a;color:#fff;font-family:Verdana,sans-serif;touch-action:manipulation;user-select:none}
+.game{width:min(360px,96vw,48vh);text-align:center}
+.hud{display:flex;justify-content:space-between;padding:8px 2px;font-weight:bold}
+.road{position:relative}
+canvas{display:block;width:100%;background:#3a3d44;border-left:8px solid #ffd23f;border-right:8px solid #ffd23f}
+.panel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(0,0,0,.65)}
+h1{margin:0;color:#ffd23f;font-size:2rem}
+button{font:bold 1.05rem Verdana,sans-serif;border:0;border-radius:8px;padding:12px 24px;background:#ffd23f;color:#222;cursor:pointer}
+.controls{display:flex;gap:8px;margin-top:8px}
+.controls button{flex:1;touch-action:none}
